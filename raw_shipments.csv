@@ -1,0 +1,9 @@
+shipment_id,order_id,origin_city,destination_city,carrier,promised_hours,actual_hours,status
+SHP101,ORD5001,Hyderabad,Bengaluru,BlueDart,24,22,Delivered
+SHP102,ORD5002,Hyderabad,Mumbai,Delhivery,36,41,Delivered
+SHP102,ORD5002,Hyderabad,Mumbai,Delhivery,36,41,Delivered
+SHP103,ORD5003,Hyderabad,Chennai,EcomExpress,24,,In_Transit
+SHP104,ORD5004,Secunderabad,Delhi,BlueDart,48,45,Delivered
+SHP105,ORD5005,Hyderabad,Pune,Delhivery,24,29,Delivered
+SHP106,ORD5006,,Kolkata,BlueDart,48,52,Delivered
+SHP107,ORD5007,Hyderabad,Bengaluru,EcomExpress,24,20,Delivered
